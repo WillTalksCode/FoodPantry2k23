@@ -1,3 +1,2 @@
 # FoodPantry2k23
- A remake of a project I did years ago as part of an internship, although I'm redoing it in .netcore.  It's a work in progress.
- The code in this project is my own as was written at home.
+FoodPantry2k23 is my own food pantry records project, written at home from scratch in 2023. It uses made-up data only. It shares no code, schema or data with any internship or employer work, and no employer or client uses it.
